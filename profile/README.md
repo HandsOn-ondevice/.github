@@ -5,17 +5,20 @@
 
 한성대학교 모바일시스템응용프로젝트(2026학년도 2학기) · 산학협력 (주)마음AI · 8분반 5팀 온디
 
+<img width="3000" height="1688" alt="8 5팀(온디) 최종발표자료_page-0001" src="https://github.com/user-attachments/assets/f5a224de-e09c-4178-b840-141a5a042a58" />
+
+
 ---
 
 ## 팀 소개
 
 | 이름 | 역할 | 맡은 일 |
 |---|---|---|
-| 윤혜성(팀장) | AI | 명령 해석 모델 데이터 설계와 LoRA 학습, 보드 모델 배치, 보드 음성(STT·TTS) 연결 |
-| 김가람 | 앱 | 신규 연구생 화면(실험 준비·실행·완료·결과 제출), 디자인 적용 |
-| 김서희 | 서버 | 백엔드 API(세션·상태 전이·복구·제출), 앱 연동, 보드 배포 |
-| 신영서 | 하드웨어 | 보드 네트워크, 초음파 거리·조도 센서와 LED 연동, 실물 검증 |
-| 이재원 | 앱 | 앱 기반 구조와 디자인 시스템, 숙련자 화면(초안 편집·기준값·승인·검토), 보드 API 연동, E2E 테스트 |
+| [윤혜성(팀장)](https://github.com/hyesngy) | AI | 명령 해석 모델 데이터 설계와 LoRA 학습, 보드 모델 배치, 보드 음성(STT·TTS) 연결 |
+| [김가람](https://github.com/gr0111) | 앱 | 신규 연구생 화면(실험 준비·실행·완료·결과 제출), 디자인 적용 |
+| [김서희](https://github.com/Kimsuhhee04) | 서버 | 백엔드 API(세션·상태 전이·복구·제출), 앱 연동, 보드 배포 |
+| [신영서](https://github.com/yurnnseo) | 하드웨어 | 보드 네트워크, 초음파 거리·조도 센서와 LED 연동, 실물 검증 |
+| [이재원](https://github.com/jwon0523) | 앱 | 앱 기반 구조와 디자인 시스템, 숙련자 화면(초안 편집·기준값·승인·검토), 보드 API 연동, E2E 테스트 |
 
 - 지도교수: 정병덕(한성대학교 IT공과대학 컴퓨터공학부)
 - 산업체 멘토: (주)마음AI
@@ -42,30 +45,6 @@
 - **앱**: Expo + React Native(TypeScript), Android 대상. 공유기 내부망으로 보드 백엔드에 접속합니다.
 - **백엔드**: FastAPI + SQLite. 보드에서 systemd 서비스로 실행합니다.
 
-### 핵심 수치 (Orange Pi 5 Plus 보드 기준)
-
-| 항목 | 결과 |
-|---|---|
-| 명령·인자 일치 (개발 150문장) | 92.0% |
-| 이유 코드까지 일치 (개발 150문장) | 79.3% |
-| 명령·인자 일치 (학습·선택에 쓰지 않은 고정 160문장) | 81.9% |
-| 실행하면 안 되는 문장 실행 (개발 150문장 중 30문장) | 0건 |
-| 응답 시간 | 중앙값 3.32초, p95 4.52초 |
-| 형식에 맞는 JSON | 150 / 150 |
-| 모델 파일 / 메모리 | 1.32GB / 2.9GB |
-
-## 개발문서 6종
-
-| # | 문서 | 내용 |
-|---|---|---|
-| 1 | [기획서](https://github.com/HandsOn-ondevice/.github/blob/main/docs/01_plan.pdf) | 배경과 문제, 목표, 범위, 요구사항, 팀 구성, 추진 경과 |
-| 2 | [설계서](https://github.com/HandsOn-ondevice/.github/blob/main/docs/02_design.pdf) | 시스템 구성, 명령 처리 흐름, 상태 모델, 모델·데이터·API 설계, 앱 화면, 보드 구조 |
-| 3 | [구현 보고](https://github.com/HandsOn-ondevice/.github/blob/main/docs/03_implementation.pdf) | 모델 학습, 보드 배치와 음성, 센서 연동, 앱·백엔드 구현, GitHub 협업 |
-| 4 | [테스트 결과](https://github.com/HandsOn-ondevice/.github/blob/main/docs/04_test.pdf) | 모델 평가, 보드 성능, 자동 테스트, 실물 검증과 시연 기록 |
-| 5 | [회고](https://github.com/HandsOn-ondevice/.github/blob/main/docs/05_retrospective.pdf) | 계획과 실제, 잘된 점, 문제와 배운 점, 다음 단계 |
-| 6 | [발표자료](https://github.com/HandsOn-ondevice/.github/blob/main/docs/06_presentation.pdf) | 최종 발표평가 발표자료 |
-
-통합본: [개발문서 v1.1](https://github.com/HandsOn-ondevice/.github/blob/main/docs/HandsOn_devdoc_v1.1.pdf)
 
 ## 저장소
 
